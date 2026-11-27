@@ -573,7 +573,7 @@ https://docs.netapp.com/us-en/data-services-copy-sync/reference-supported-relati
 
 現在您可以透過將一個系統拖曳到另一個系統上來從系統頁面設定同步關係。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-enable-drag-and-drop.png["顯示NetApp Console中的通知中心的螢幕截圖。"]
+image:screenshot-enable-drag-and-drop.png["顯示NetApp Console中的通知中心的螢幕截圖。"]
 
 
 
@@ -581,7 +581,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 現在，您可以透過從系統頁面選擇系統，然後從右側面板選擇同步選項來為 Azure Blob 儲存體或 Google Cloud Storage 設定同步關係。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-enable-panel.png["顯示NetApp Console中的通知中心的螢幕截圖。"]
+image:screenshot-enable-panel.png["顯示NetApp Console中的通知中心的螢幕截圖。"]
 
 
 
@@ -714,7 +714,7 @@ https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationship
 
 現在可以使用新的*通知*設定來同步關係。此設定可讓您選擇是否在NetApp控制台的通知中心接收Cloud Sync通知。您可以啟用資料同步成功、資料同步失敗和資料同步取消的通知。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-notification-center.png["顯示NetApp Console中的通知中心的螢幕截圖。"]
+image:screenshot-notification-center.png["顯示NetApp Console中的通知中心的螢幕截圖。"]
 
 https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-relationships.html#change-the-settings-for-a-sync-relationship["了解有關更改同步關係設定的詳細信息"]。
 
@@ -744,7 +744,7 @@ https://docs.netapp.com/us-en/data-services-copy-sync/task-managing-data-brokers
 
 現在您可以過濾同步儀表板的內容，以便更輕鬆地找到符合特定狀態的同步關係。例如，您可以篩選狀態為失敗的同步關係
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-filter.png["螢幕截圖顯示了儀表板頂部的按同步狀態過濾選項。"]
+image:screenshot-sync-filter.png["螢幕截圖顯示了儀表板頂部的按同步狀態過濾選項。"]
 
 
 
@@ -758,7 +758,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 現在您可以按同步關係名稱對儀表板進行排序。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-sort.png["螢幕截圖顯示了儀表板上可用的按名稱排序選項。"]
+image:screenshot-sync-sort.png["螢幕截圖顯示了儀表板上可用的按名稱排序選項。"]
 
 
 
@@ -767,7 +767,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 在先前的版本中，我們引入了Cloud Sync與 Cloud Data Sense 的整合。在此更新中，我們透過更輕鬆地建立同步關係來增強整合。從 Cloud Data Sense 啟動資料同步後，所有來源資訊都包含在一個步驟中，只需要您輸入一些關鍵詳細資訊。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-data-sense.png["螢幕截圖顯示了直接從 Cloud Data Sense 啟動新同步後出現的 Data Sense Integration 頁面。"]
+image:screenshot-sync-data-sense.png["螢幕截圖顯示了直接從 Cloud Data Sense 啟動新同步後出現的 Data Sense Integration 頁面。"]
 
 
 
@@ -783,11 +783,11 @@ image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/
 
 例如，當您建立新的同步關係時，您可以選擇與該關係一起使用的資料代理程式_群組_，而不是特定的資料代理。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-select-data-broker-group.png["同步關係精靈的螢幕截圖，顯示資料代理組選擇。"]
+image:screenshot-sync-select-data-broker-group.png["同步關係精靈的螢幕截圖，顯示資料代理組選擇。"]
 
 在*管理資料代理*標籤中，我們也顯示資料代理群組正在管理的同步關係的數量。
 
-image:https://raw.githubusercontent.com/NetAppDocs/data-services-copy-sync/main/media/screenshot-sync-group-relationships.png["管理資料代理頁面的螢幕截圖，顯示資料代理群組及其詳細信息，包括其管理的關係數量。"]
+image:screenshot-sync-group-relationships.png["管理資料代理頁面的螢幕截圖，顯示資料代理群組及其詳細信息，包括其管理的關係數量。"]
 
 
 

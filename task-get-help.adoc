@@ -7,7 +7,7 @@ summary: 'NetApp以多種方式為NetApp Console提供支援。全天候提供�
 = 取得 NetApp Copy and Sync 的協助
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
@@ -87,7 +87,7 @@ NetApp 以多種方式為 NetApp Console 及其雲端服務提供支援。全天
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-create-case.png["這是「建立案例」表單的快照，您可以透過該表單向 NetApp 支援部門建立案例。"]
+image:screenshot-create-case.png["這是「建立案例」表單的快照，您可以透過該表單向 NetApp 支援部門建立案例。"]
 
 
 
@@ -141,10 +141,10 @@ image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/scr
 ** 在「組織案例」下，選擇「檢視」以檢視與貴公司相關的所有案例。
 ** 您可以選擇確切的日期範圍或選擇不同的時間範圍來修改日期範圍。
 ** 篩選各列的內容。
-** 選取 image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-columns.png["表格中出現的加號圖示"]，然後選擇要顯示的欄，即可變更表格中顯示的欄。
+** 選取 image:icon-table-columns.png["表格中出現的加號圖示"]，然後選擇要顯示的欄，即可變更表格中顯示的欄。
 
 
-. 透過選取 image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-action.png["表格最後一列出現的一個有三個點的圖示"] 並選取其中一個可用選項來管理現有案例：
+. 透過選取 image:icon-table-action.png["表格最後一列出現的一個有三個點的圖示"] 並選取其中一個可用選項來管理現有案例：
 +
 ** *檢視案例*：檢視特定案例的完整詳細資訊。
 ** *更新案例記錄*：提供有關您問題的更多詳細資料，或選擇 *Upload files* 以附加最多五個檔案。

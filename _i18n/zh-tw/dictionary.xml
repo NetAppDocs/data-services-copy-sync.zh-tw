@@ -1838,10 +1838,6 @@
   <block id="411af02bdc9672ad2ee32883bb960a04" category="list-text">輸入資料代理程式的名稱，然後選取 *Continue* 。</block>
   <block id="e75a211b2366ec05af877ea76987f1de" category="paragraph">說明頁面載入完畢後，請按照說明操作，其中包含一個用於下載安裝程式的唯一連結。</block>
   <block id="97ee9add392d14ccabb3000701440c2d" category="list-text">選擇啟用對 *AWS*、*Google Cloud* 或兩者的存取。</block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">如果您需要刷新登入憑證令牌，<block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
   <block id="1f1742ab02e7e7062c1555542e36acba" category="paragraph"><block ref="2ef439a715e39363e973f7db937017ca" category="inline-link-rx"></block>。</block>
   <block id="1a90436cad6b2c834a6f0bf4b63bb676" category="paragraph">深入瞭解<block ref="185be9890bef04443cd0fba90b4aff11" category="inline-link-rx"></block>。</block>
   <block id="c84b66046eeb5b846fd10c3ad5bc3f84" category="paragraph">若要新增客戶管理的 KMS 金鑰，您需要使用具有 <block ref="ba201918902210c88f8430a2eea6c40d" category="inline-link-macro-rx"></block> 的資料代理人，且該金鑰必須與儲存桶位於同一區域。</block>
@@ -1886,7 +1882,6 @@
   <block id="c7f5c1a75acc58c6f004efc0ce1eba09" category="list-text">*附件（選購）*：一次最多可上傳五個附件。</block>
   <block id="bfa80e7aaad6da353b431bff3a0e12d6" category="paragraph">每個檔案的大小限制為 25 MB。支援的檔案副檔名有：txt、log、pdf、jpg/jpeg、rtf、doc/docx、xls/xlsx 和 csv。</block>
   <block id="baaf0e61add7d12cf8d12e023d5aef18" category="inline-image-macro">這是「建立案例」表單的快照，您可以透過該表單向 NetApp 支援部門建立案例。</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="18f487556417bb6d9721a7005ae097c9" category="paragraph">螢幕上會彈出一個窗口，顯示您的支援案例編號。NetApp 支援專員將審查您的案例，並儘快與您聯繫。</block>
   <block id="0ff9b4b8684b9e03c9c1e1320935eae3" category="paragraph">若要查看您的支援案例歷史記錄，您可以選擇 *Settings &gt; Timeline*，然後尋找名為「create support case」的行動。最右側的按鈕可讓您展開該行動以查看詳細資訊。</block>
   <block id="5c56753585e89a84941bb3a78bc681af" category="paragraph">建立案例時，您可能會遇到以下錯誤訊息：</block>
@@ -1910,9 +1905,7 @@
   <block id="059e856250b59be3069246887b74a23c" category="list-text">您可以選擇確切的日期範圍或選擇不同的時間範圍來修改日期範圍。</block>
   <block id="a1bb576be9e5a356290f231efb51b3f5" category="list-text">篩選各列的內容。</block>
   <block id="1c6ea5ef583389e18e7d7bda70beaa71" category="inline-image-macro">表格中出現的加號圖示</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text">選取 <block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block>，然後選擇要顯示的欄，即可變更表格中顯示的欄。</block>
   <block id="ad0ae9ea1f2e8d973a9a0f6bb169f494" category="inline-image-macro">表格最後一列出現的一個有三個點的圖示</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text">透過選取 <block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block> 並選取其中一個可用選項來管理現有案例：</block>
   <block id="6d9dd74e7709ef802d299966f7898f6b" category="list-text">*檢視案例*：檢視特定案例的完整詳細資訊。</block>
   <block id="8e6b52a532a4fbbfc98dca3ebfa5f1e6" category="list-text">*更新案例記錄*：提供有關您問題的更多詳細資料，或選擇 *Upload files* 以附加最多五個檔案。</block>
   <block id="bb6d5d351525342dd6b3cf4d15b6f298" category="list-text">*結案*：提供有關您結案原因的詳細資訊，然後選擇 *結案*。</block>
@@ -1954,16 +1947,8 @@
   <block id="e2be7adcbbef482869f9951a2e371de1" category="paragraph"><block ref="a8b76d696c6ca8eb8a4ae86d89da41f8" category="inline-link-rx"></block>。</block>
   <block id="23c10782c125c60cca42e039a105cba5" category="paragraph">在建立包含 Google 雲端硬碟的同步關係之前，您需要設定一個具有所需權限和私鑰的服務帳戶<block ref="177f64ae53d3dda9456dde17532b5a0a" category="inline-link-rx"></block>。</block>
   <block id="cfbcf25689b602922d1acb812bba1e4e" category="paragraph"><block ref="68cfb8ba95cd656b41ffbd7915a586c8" category="inline-link-rx"></block>。</block>
-  <block id="84bf48967c4e7acf934559a16036b0e2" category="paragraph"><block ref="84bf48967c4e7acf934559a16036b0e2" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="610362c657e6f518cf6b908fae6f133a" category="paragraph"><block ref="610362c657e6f518cf6b908fae6f133a" category="inline-image-macro-rx" type="image"></block></block>
   <block id="1c1be8fe7145fda1c2892482c6f40c58" category="paragraph"><block ref="b0823f7496873fca69e9dc47a96132ae" category="inline-link-rx"></block>。</block>
-  <block id="c8901dbd7d7e0676777f7e58170441f8" category="paragraph"><block ref="c8901dbd7d7e0676777f7e58170441f8" category="inline-image-macro-rx" type="image"></block></block>
   <block id="3c4e3991e5af5b4cc64a22d3d7ea9c68" category="paragraph"><block ref="f7cd9657b6e8275da694cc52cf9d6fe5" category="inline-link-rx"></block>。</block>
-  <block id="893ae1d6accefd405109edc45da1d68d" category="paragraph"><block ref="893ae1d6accefd405109edc45da1d68d" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="a2b4da244eb549e37781250fbc235a5c" category="paragraph"><block ref="a2b4da244eb549e37781250fbc235a5c" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="c0564b9d8fe0b44caec939b98954c821" category="paragraph"><block ref="c0564b9d8fe0b44caec939b98954c821" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="23239688169f4a4cc657d5ef5443f34b" category="paragraph"><block ref="23239688169f4a4cc657d5ef5443f34b" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="7bed8c71bfbfa7b7847f7029d0d74ccc" category="paragraph"><block ref="7bed8c71bfbfa7b7847f7029d0d74ccc" category="inline-image-macro-rx" type="image"></block></block>
   <block id="6c786f9f2baf8236d6ee8e864e78e415" category="list-text"><block ref="6c786f9f2baf8236d6ee8e864e78e415" category="inline-link-rx"></block></block>
   <block id="46a9d70b85a901c8a4c1eaf05d1a35db" category="admonition">設定同步計畫時，必須輸入「下次自動同步開始時間」。Copy and Sync 使用 UTC 時間，而非本地時間。設定規劃時間時，請據此做好規劃。</block>
   <block id="240f236bfdc0495169ba6aec758c6dd2" category="list-text">選擇未來同步的週期性排程，或關閉同步排程。您可以排程關係以同步資料，最快可設定為每 1 分鐘同步一次。排程也可設定為每小時或每天的頻率。</block>
@@ -1984,4 +1969,19 @@
   <block id="179cd4e2019e6bd0efc41a52dd0309ce" category="paragraph">Web UI 中提供的 NetApp Copy and Sync 功能也可透過 REST API 使用。</block>
   <block id="1ca5468c0099601dc8f36fcd68af7a67" category="doc">NetApp Copy and Sync 中的授權選項</block>
   <block id="1c99ab59b84d49eef96f65a6c966d304" category="list-text">Red Hat Enterprise Linux 8.5、8.8、8.9、9.4 與 9.8</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text">選取 <block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block>，然後選擇要顯示的欄，即可變更表格中顯示的欄。</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">透過選取 <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> 並選取其中一個可用選項來管理現有案例：</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">如果您需要刷新登入憑證令牌，<block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
+  <block id="b9324d919ac91962702abef99f4b3b5c" category="paragraph"><block ref="b9324d919ac91962702abef99f4b3b5c" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="1c6e94a58b2241a25a35c5c79db10a3f" category="paragraph"><block ref="1c6e94a58b2241a25a35c5c79db10a3f" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e708f65a09f16b417565641ccec02c75" category="paragraph"><block ref="e708f65a09f16b417565641ccec02c75" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="b5f5f707aed7c770f3699444b445aaa3" category="paragraph"><block ref="b5f5f707aed7c770f3699444b445aaa3" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="4c05f3b2ac911e7eb3be399ccbd6d236" category="paragraph"><block ref="4c05f3b2ac911e7eb3be399ccbd6d236" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="c52509e09917e0e29ac603ef598d3f69" category="paragraph"><block ref="c52509e09917e0e29ac603ef598d3f69" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e781903d5b4496684ba5bd448544c498" category="paragraph"><block ref="e781903d5b4496684ba5bd448544c498" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="005ce66517c857d10ae46724b7a65f99" category="paragraph"><block ref="005ce66517c857d10ae46724b7a65f99" category="inline-image-macro-rx" type="image"></block></block>
 </blocks>
